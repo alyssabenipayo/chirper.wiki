@@ -2,6 +2,7 @@ Tested on Linux VM (Ubuntu)
 
 https://bootcamp.laravel.com/blade/installation
 - Run `php artisan serve` to see Register page
+![image](https://user-images.githubusercontent.com/38295612/196365713-f0b903e3-ff30-444c-a207-eb80ae5b9f65.png)
 
 Debugging References
 - https://askubuntu.com/questions/426750/how-can-i-update-my-nodejs-to-the-latest-version
