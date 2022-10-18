@@ -1,5 +1,8 @@
 Tested on Linux VM (Ubuntu)
 
+https://bootcamp.laravel.com/blade/installation
+- Run `php artisan serve` to see Register page
+
 Debugging References
 - https://askubuntu.com/questions/426750/how-can-i-update-my-nodejs-to-the-latest-version
 - https://stackoverflow.com/questions/73485639/php-laravel-error-your-requirements-could-not-be-resolved-to-an-installable-se
